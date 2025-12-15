@@ -1,0 +1,214 @@
+/* VSCode Theme System - Dark and Light themes */
+
+:root {
+  --vscode-border-color: #2b2b2b;
+  /* Menu Bar - Dark Theme */
+  --vscode-menu-background: #3c3c3c;
+  --vscode-menu-foreground: #cccccc;
+  --vscode-menu-border: var(--vscode-border-color);
+  --vscode-menu-selectionBackground: rgba(255, 255, 255, 0.1);
+  --vscode-menu-selectionForeground: #ffffff;
+  --vscode-menu-separatorBackground: #454545;
+
+  /* Activity Bar - Dark Theme */
+  --vscode-activityBar-background: #333333;
+  --vscode-activityBar-foreground: #ffffff;
+  --vscode-activityBar-inactiveForeground: #b3b3b3;
+  --vscode-activityBar-border: var(--vscode-border-color);
+  --vscode-activityBar-activeBorder: #ffffff;
+  --vscode-activityBarBadge-background: #007acc;
+  --vscode-activityBarBadge-foreground: #ffffff;
+
+  /* Sidebar - Dark Theme */
+  --vscode-sideBar-background: #252526;
+  --vscode-sideBar-foreground: #cccccc;
+  --vscode-sideBar-border: var(--vscode-border-color);
+  --vscode-sideBarTitle-foreground: #cccccc;
+  --vscode-sideBarSectionHeader-background: #252526;
+  --vscode-sideBarSectionHeader-foreground: #cccccc;
+  --vscode-sideBarSectionHeader-border: #2b2b2b;
+
+  /* Editor - Dark Theme */
+  --vscode-editor-background: #1e1e1e;
+  --vscode-editor-foreground: #d4d4d4;
+  --vscode-editorGroupHeader-tabsBackground: #252526;
+  --vscode-editorGroupHeader-tabsBorder: #2b2b2b;
+  --vscode-tab-activeBackground: #1e1e1e;
+  --vscode-tab-activeForeground: #ffffff;
+  --vscode-tab-inactiveBackground: #2d2d2d;
+  --vscode-tab-inactiveForeground: #969696;
+  --vscode-tab-border: #252526;
+  --vscode-tab-activeBorder: #007acc;
+  --vscode-tab-unfocusedActiveBorder: #2b2b2b;
+  --vscode-tab-hoverBackground: #2a2a2a;
+  --vscode-tab-hoverBorder: #2a2a2a;
+
+  /* Panel - Dark Theme */
+  --vscode-panel-background: #1e1e1e;
+  --vscode-panel-border: #2b2b2b;
+  --vscode-panelTitle-activeBorder: #007acc;
+  --vscode-panelTitle-activeForeground: #ffffff;
+  --vscode-panelTitle-inactiveForeground: #969696;
+
+  /* Status Bar - Dark Theme */
+  --vscode-statusBar-background: #007acc;
+  --vscode-statusBar-foreground: #ffffff;
+  --vscode-statusBar-border: #007acc;
+  --vscode-statusBar-noFolderBackground: #68217a;
+  --vscode-statusBar-debuggingBackground: #cc6633;
+
+  /* Buttons and Interactive Elements */
+  --vscode-button-background: #0e639c;
+  --vscode-button-foreground: #ffffff;
+  --vscode-button-hoverBackground: #1177bb;
+  --vscode-button-secondaryBackground: #3a3d41;
+  --vscode-button-secondaryForeground: #cccccc;
+  --vscode-button-secondaryHoverBackground: #45494e;
+
+  /* Input */
+  --vscode-input-background: #3c3c3c;
+  --vscode-input-foreground: #cccccc;
+  --vscode-input-border: #3c3c3c;
+  --vscode-input-placeholderForeground: #767676;
+
+  /* Lists and Trees */
+  --vscode-list-activeSelectionBackground: #04395e;
+  --vscode-list-activeSelectionForeground: #ffffff;
+  --vscode-list-inactiveSelectionBackground: #37373d;
+  --vscode-list-hoverBackground: #2a2d2e;
+  --vscode-list-hoverForeground: #cccccc;
+  --vscode-list-focusBackground: #062f4a;
+
+  /* Scrollbars */
+  --vscode-scrollbarSlider-background: rgba(121, 121, 121, 0.4);
+  --vscode-scrollbarSlider-hoverBackground: rgba(100, 100, 100, 0.7);
+  --vscode-scrollbarSlider-activeBackground: rgba(191, 191, 191, 0.4);
+
+  /* Borders */
+  --vscode-contrastBorder: transparent;
+  --vscode-contrastActiveBorder: transparent;
+
+  /* Welcome Page */
+  --vscode-welcomePage-background: #1e1e1e;
+  --vscode-welcomePage-tileBackground: #252526;
+  --vscode-welcomePage-tileBorder: #454545;
+  --vscode-welcomePage-tileHoverBackground: #2c2c2d;
+  --vscode-welcomePage-progressBackground: #252526;
+  --vscode-welcomePage-progressForeground: #007acc;
+  --vscode-walkThrough-embeddedEditorBackground: #2c2c2c;
+
+  /* Text colors */
+  --vscode-foreground: #cccccc;
+  --vscode-descriptionForeground: #969696;
+  --vscode-errorForeground: #f48771;
+  --vscode-textLink-foreground: #3794ff;
+  --vscode-textLink-activeForeground: #4daafc;
+  --vscode-textPreformat-foreground: #d7ba7d;
+  --vscode-textBlockQuote-background: #2d2d2d;
+  --vscode-textBlockQuote-border: #454545;
+  --vscode-textCodeBlock-background: #2d2d2d;
+
+  /* Icons */
+  --vscode-icon-foreground: #c5c5c5;
+
+  /* Shadows */
+  --vscode-widget-shadow: rgba(0, 0, 0, 0.36);
+  --vscode-scrollbar-shadow: #000000;
+}
+
+/* Light Theme Override */
+[data-theme='light'] {
+  --vscode-border-color: #e2e2e2;
+  /* Menu Bar - Light Theme */
+  --vscode-menu-background: #f3f3f3;
+  --vscode-menu-foreground: #383838;
+  --vscode-menu-border: var(--vscode-border-color);
+  --vscode-menu-selectionBackground: rgba(0, 0, 0, 0.1);
+  --vscode-menu-selectionForeground: #000000;
+  --vscode-menu-separatorBackground: #e7e7e7;
+
+  /* Activity Bar - Light Theme (保持深色，与 VSCode 一致) */
+  --vscode-activityBar-background: #f3f3f3;
+  --vscode-activityBar-foreground: #383838;
+  --vscode-activityBar-border: var(--vscode-border-color);
+  --vscode-activityBar-inactiveForeground: #b3b3b3;
+  --vscode-activityBar-activeBorder: #ffffff;
+  --vscode-activityBarBadge-background: #007acc;
+
+  /* Sidebar - Light Theme */
+  --vscode-sideBar-background: #f3f3f3;
+  --vscode-sideBar-foreground: #383838;
+  --vscode-sideBar-border: var(--vscode-border-color);
+  --vscode-sideBarTitle-foreground: #383838;
+  --vscode-sideBarSectionHeader-background: #f3f3f3;
+  --vscode-sideBarSectionHeader-foreground: #383838;
+
+  /* Editor - Light Theme */
+  --vscode-editor-background: #ffffff;
+  --vscode-editor-foreground: #000000;
+  --vscode-editorGroupHeader-tabsBackground: #f3f3f3;
+  --vscode-tab-activeBackground: #ffffff;
+  --vscode-tab-activeForeground: #000000;
+  --vscode-tab-inactiveBackground: #ececec;
+  --vscode-tab-inactiveForeground: #5a5a5a;
+  --vscode-tab-border: #f3f3f3;
+  --vscode-tab-activeBorder: #005fb8;
+  --vscode-tab-hoverBackground: #e8e8e8;
+
+  /* Panel - Light Theme */
+  --vscode-panel-background: #ffffff;
+  --vscode-panel-border: #e7e7e7;
+  --vscode-panelTitle-activeBorder: #005fb8;
+  --vscode-panelTitle-activeForeground: #000000;
+  --vscode-panelTitle-inactiveForeground: #5a5a5a;
+
+  /* Status Bar - Light Theme */
+  --vscode-statusBar-background: #007acc;
+  --vscode-statusBar-foreground: #ffffff;
+
+  /* Buttons and Interactive Elements */
+  --vscode-button-background: #007acc;
+  --vscode-button-hoverBackground: #005fb8;
+  --vscode-button-secondaryBackground: #e7e7e7;
+  --vscode-button-secondaryForeground: #5a5a5a;
+  --vscode-button-secondaryHoverBackground: #d6d6d6;
+
+  /* Input */
+  --vscode-input-background: #ffffff;
+  --vscode-input-foreground: #000000;
+  --vscode-input-border: #cecece;
+  --vscode-input-placeholderForeground: #767676;
+
+  /* Lists and Trees */
+  --vscode-list-activeSelectionBackground: #0060c0;
+  --vscode-list-activeSelectionForeground: #ffffff;
+  --vscode-list-inactiveSelectionBackground: #e4e6f1;
+  --vscode-list-hoverBackground: #f0f0f0;
+  --vscode-list-hoverForeground: #000000;
+
+  /* Welcome Page */
+  --vscode-welcomePage-background: #ffffff;
+  --vscode-welcomePage-tileBackground: #f3f3f3;
+  --vscode-welcomePage-tileBorder: #e7e7e7;
+  --vscode-welcomePage-tileHoverBackground: #e8e8e8;
+
+  /* Text colors */
+  --vscode-foreground: #000000;
+  --vscode-descriptionForeground: #717171;
+  --vscode-textLink-foreground: #006ab1;
+  --vscode-textLink-activeForeground: #005fb8;
+
+  /* Icons */
+  --vscode-icon-foreground: #5a5a5a;
+}
+
+/* Utility classes for VSCode theme */
+.vscode-dark {
+  background-color: var(--vscode-editor-background);
+  color: var(--vscode-editor-foreground);
+}
+
+.vscode-light {
+  background-color: var(--vscode-editor-background);
+  color: var(--vscode-editor-foreground);
+}

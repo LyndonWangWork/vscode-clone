@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "electron": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "electron-mcp-server"
+      ],
+      "env": {
+        "SECURITY_LEVEL": "DEVELOPMENT",
+        "SCREENSHOT_ENCRYPTION_KEY": "26807ecfe19d9411bce0d180855eec6ade0858e1caa677bb8fad6a26462fa0b4"
+      }
+    }
+  }
+}

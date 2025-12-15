@@ -1,0 +1,56 @@
+.activity-bar {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 48px;
+  height: 100%;
+  background-color: var(--vscode-activityBar-background);
+  border-right: 1px solid var(--vscode-activityBar-border);
+  flex-shrink: 0;
+}
+
+.activity-bar-top,
+.activity-bar-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.activity-bar-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  background: transparent;
+  border: none;
+  border-left: 2px solid transparent;
+  color: var(--vscode-activityBar-inactiveForeground);
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.2s ease;
+  position: relative;
+}
+
+.activity-bar-item:hover {
+  color: var(--vscode-activityBar-foreground);
+}
+
+.activity-bar-item[data-active="true"] {
+  color: var(--vscode-activityBar-foreground);
+  border-left-color: var(--vscode-activityBar-activeBorder);
+}
+
+.activity-bar-item svg {
+  width: 24px;
+  height: 24px;
+}
+
+.activity-bar-item:focus {
+  outline: none;
+}
+
+.activity-bar-item:focus-visible {
+  outline: 1px solid var(--vscode-activityBar-foreground);
+  outline-offset: -1px;
+}
